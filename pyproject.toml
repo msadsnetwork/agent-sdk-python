@@ -1,6 +1,6 @@
 [project]
 name = "msads-agent"
-version = "0.1.0"
+version = "0.1.1"
 description = "MS Ads Agent Exchange server SDK (offers, events, HMAC request signing)"
 readme = "README.md"
 license = { text = "MIT" }

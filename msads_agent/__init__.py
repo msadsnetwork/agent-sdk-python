@@ -8,7 +8,7 @@ Never ship the key or signing secret inside a mobile app or browser: call this f
 """
 import hashlib, hmac, json, secrets, time, urllib.request, urllib.error
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 DEFAULT_BASE = "https://msadsnetwork.com"
 
 
